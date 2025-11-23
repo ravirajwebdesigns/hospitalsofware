@@ -36,3 +36,42 @@
     transform: rotate(360deg);
   }
 }
+/* For Chrome, Edge, and Safari */
+::-webkit-scrollbar {
+  width: 8px; /* Adjust scrollbar width */
+}
+
+::-webkit-scrollbar-track {
+  background: #d5d7da; /* gray-900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #616264; /* slightly lighter gray for contrast */
+  border-radius: 4px;
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin; /* Options: auto, thin, none */
+  scrollbar-color: #686767 #d1d2d4; /* thumb color track color */
+}
+/* ``````````````````````````````````````````````````````````````````````````````````` */
+/* For Chrome, Edge, and Safari */
+.dark ::-webkit-scrollbar {
+  width: 8px; /* Adjust scrollbar width */
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1f2937; /* gray-900 */
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background-color: #020815; /* slightly lighter gray for contrast */
+  border-radius: 4px;
+}
+
+/* For Firefox */
+.dark * {
+  scrollbar-width: thin; /* Options: auto, thin, none */
+  scrollbar-color: #1f2937 #020815; /* thumb color track color */
+}
